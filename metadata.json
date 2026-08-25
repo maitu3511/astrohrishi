@@ -1,0 +1,6 @@
+{
+  "name": "Astro With Hrishi",
+  "description": "Premium Vedic astrology consultations, Kundli, horoscope analysis, and spiritual astrology shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
